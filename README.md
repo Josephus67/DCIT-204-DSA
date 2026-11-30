@@ -1,3 +1,5 @@
+ASSIGNMENT 
+
 Write a Java application that allows users to choose the searching or sorting algorithm type and request the list of items to search or sort.
 •Compute the running time of the algorithms (theoretical or empirical analysis approach)
 Determine the time complexity of your algorithm, searching and sorting algorithms.
